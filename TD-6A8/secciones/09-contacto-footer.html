@@ -1,93 +1,369 @@
-<!-- ======================= ALUMNO 9: CONTACTO + NEWSLETTER + FOOTER ======================= -->
+
+<!-- =========================================================
+     ALUMNO 9: CONTACTO + NEWSLETTER + FOOTER
+     ========================================================= -->
+
+<!-- SECCIÓN DE CONTACTO -->
 <section class="seccion a9-seccion" id="contacto">
-  <div class="contenedor">
-    <p class="eyebrow">Estamos para ayudarte</p>
-    <h2 class="titulo-seccion">Contáctanos</h2>
-    <p class="subtitulo-seccion">Escríbenos y te respondemos por WhatsApp en minutos.</p>
 
-    <div class="a9-grid">
-      <!-- Datos de la tienda -->
-      <div class="a9-info">
-        <div class="a9-dato"><span>📍</span><div><h4>Dirección</h4><p>Av. Universitaria 1234, Comas – Lima</p></div></div>
-        <div class="a9-dato"><span>📞</span><div><h4>Teléfono / WhatsApp</h4><p>+51 999 999 999</p></div></div>
-        <div class="a9-dato"><span>🕒</span><div><h4>Horario</h4><p>Lunes a sábado de 9:00 a. m. a 8:00 p. m.</p></div></div>
-        <div class="a9-dato"><span>✉️</span><div><h4>Correo</h4><p>ventas@modaurbana.pe</p></div></div>
-      </div>
+    <div class="contenedor">
 
-      <!-- Formulario: al enviarlo abre WhatsApp con el mensaje escrito -->
-      <form class="a9-form" id="a9-form" novalidate>
-        <label>Nombre completo
-          <input type="text" id="a9-nombre" placeholder="Ej: Ana Torres">
-        </label>
-        <label>Celular
-          <input type="tel" id="a9-celular" placeholder="Ej: 987654321" maxlength="9">
-        </label>
-        <label>Motivo
-          <select id="a9-motivo">
-            <option>Consulta de tallas</option>
-            <option>Estado de mi pedido</option>
-            <option>Cambios y devoluciones</option>
-            <option>Otro</option>
-          </select>
-        </label>
-        <label>Mensaje
-          <textarea id="a9-mensaje" rows="4" placeholder="Escribe tu consulta..."></textarea>
-        </label>
-        <p class="a9-error" id="a9-error"></p>
-        <button type="submit" class="btn">Enviar por WhatsApp</button>
-      </form>
+        <div class="a9-encabezado">
+            <p class="a9-eyebrow">Estamos para ayudarte</p>
+
+            <h2 class="titulo-seccion">Hablemos contigo</h2>
+
+            <p class="subtitulo-seccion">
+                ¿Tienes alguna consulta? Nuestro equipo está listo
+                para ayudarte con tus compras.
+            </p>
+        </div>
+
+        <div class="a9-grid">
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <div class="a9-info">
+
+                <div class="a9-info-intro">
+                    <span class="a9-info-etiqueta">ATENCIÓN AL CLIENTE</span>
+
+                    <h3>Estamos aquí para ti</h3>
+
+                    <p>
+                        Comunícate con nosotros. Resolveremos tus dudas
+                        sobre productos, pedidos y compras.
+                    </p>
+                </div>
+
+                <div class="a9-dato">
+                    <span class="a9-icono">📍</span>
+
+                    <div>
+                        <h4>Visítanos</h4>
+                        <p>Av. Universitaria 1234, Comas – Lima</p>
+                    </div>
+                </div>
+
+                <div class="a9-dato">
+                    <span class="a9-icono">📞</span>
+
+                    <div>
+                        <h4>Teléfono / WhatsApp</h4>
+                        <p>+51 999 999 999</p>
+                    </div>
+                </div>
+
+                <div class="a9-dato">
+                    <span class="a9-icono">🕒</span>
+
+                    <div>
+                        <h4>Horario de atención</h4>
+                        <p>Lunes a sábado, de 9:00 a. m. a 8:00 p. m.</p>
+                    </div>
+                </div>
+
+                <div class="a9-dato">
+                    <span class="a9-icono">✉️</span>
+
+                    <div>
+                        <h4>Correo electrónico</h4>
+                        <p>ventas@modaurbana.pe</p>
+                    </div>
+                </div>
+
+                <div class="a9-info-nota">
+                    <span>💬</span>
+                    <p>
+                        También puedes escribirnos directamente por
+                        WhatsApp. ¡Será un gusto atenderte!
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- FORMULARIO DE CONTACTO -->
+            <form class="a9-form" id="a9-form" novalidate>
+
+                <div class="a9-form-encabezado">
+                    <span>FORMULARIO DE CONTACTO</span>
+                    <h3>Envíanos un mensaje</h3>
+                    <p>Completa los siguientes datos para atenderte mejor.</p>
+                </div>
+
+                <div class="a9-campo">
+                    <label for="a9-nombre">Nombre completo</label>
+
+                    <input
+                        type="text"
+                        id="a9-nombre"
+                        name="nombre"
+                        placeholder="Ej. Ana Torres"
+                        autocomplete="name"
+                        maxlength="80"
+                        required
+                    >
+                </div>
+
+                <div class="a9-campo">
+                    <label for="a9-celular">Número de celular</label>
+
+                    <input
+                        type="tel"
+                        id="a9-celular"
+                        name="celular"
+                        placeholder="Ej. 987654321"
+                        inputmode="numeric"
+                        autocomplete="tel"
+                        maxlength="9"
+                        pattern="[0-9]{9}"
+                        required
+                    >
+                </div>
+
+                <div class="a9-campo">
+                    <label for="a9-motivo">Motivo de consulta</label>
+
+                    <select id="a9-motivo" name="motivo" required>
+                        <option value="Consulta de tallas">Consulta de tallas</option>
+                        <option value="Estado de mi pedido">Estado de mi pedido</option>
+                        <option value="Cambios y devoluciones">Cambios y devoluciones</option>
+                        <option value="Información de productos">Información de productos</option>
+                        <option value="Otro">Otro motivo</option>
+                    </select>
+                </div>
+
+                <div class="a9-campo">
+                    <label for="a9-mensaje">Tu mensaje</label>
+
+                    <textarea
+                        id="a9-mensaje"
+                        name="mensaje"
+                        rows="5"
+                        maxlength="600"
+                        placeholder="Cuéntanos cómo podemos ayudarte..."
+                        required
+                    ></textarea>
+                </div>
+
+                <p
+                    class="a9-error"
+                    id="a9-error"
+                    role="alert"
+                    aria-live="polite"
+                ></p>
+
+                <button type="submit" class="btn a9-boton-enviar">
+                    <span>Enviar por WhatsApp</span>
+                    <span aria-hidden="true">➜</span>
+                </button>
+
+                <p class="a9-privacidad">
+                    Al enviar el formulario, se abrirá WhatsApp con
+                    los datos de tu consulta.
+                </p>
+
+            </form>
+
+        </div>
     </div>
-  </div>
+
 </section>
 
-<!-- Newsletter -->
+
+<!-- =========================================================
+     NEWSLETTER
+     ========================================================= -->
+
 <section class="a9-newsletter">
-  <div class="contenedor a9-newsletter-caja">
-    <div>
-      <h3>Suscríbete y obtén 10% de descuento</h3>
-      <p>Recibe novedades y ofertas exclusivas en tu correo.</p>
+
+    <div class="contenedor a9-newsletter-caja">
+
+        <div class="a9-newsletter-texto">
+
+            <span class="a9-newsletter-etiqueta">
+                <span aria-hidden="true">✦</span>
+                BENEFICIOS EXCLUSIVOS
+            </span>
+
+            <h3>
+                La moda y las ofertas llegan a tu correo
+            </h3>
+
+            <p>
+                Suscríbete y recibe un 10% de descuento,
+                novedades y promociones especiales.
+            </p>
+
+        </div>
+
+        <form
+            id="a9-suscribir"
+            class="a9-suscribir"
+            novalidate
+        >
+
+            <label for="a9-correo">
+                Tu correo electrónico
+            </label>
+
+            <div class="a9-newsletter-campo">
+
+                <input
+                    type="email"
+                    id="a9-correo"
+                    name="correo"
+                    placeholder="tucorreo@ejemplo.com"
+                    autocomplete="email"
+                    maxlength="120"
+                    required
+                >
+
+                <button type="submit" class="btn">
+                    Suscribirme
+                    <span aria-hidden="true">➜</span>
+                </button>
+
+            </div>
+
+            <p
+                class="a9-newsletter-mensaje"
+                id="a9-newsletter-mensaje"
+                aria-live="polite"
+            ></p>
+
+            <small>
+                Recibirás información sobre nuestras novedades y promociones.
+            </small>
+
+        </form>
+
     </div>
-    <form id="a9-suscribir" class="a9-suscribir" novalidate>
-      <input type="email" id="a9-correo" placeholder="tucorreo@ejemplo.com">
-      <button type="submit" class="btn">Suscribirme</button>
-    </form>
-  </div>
+
 </section>
 
-<!-- Pie de página -->
+
+<!-- =========================================================
+     FOOTER / PIE DE PÁGINA
+     ========================================================= -->
+
 <footer class="a9-footer">
-  <div class="contenedor a9-footer-grid">
-    <div>
-      <p class="a9-logo">MODA<span>Urbana</span></p>
-      <p class="a9-descripcion">Ropa moderna para toda la familia. Calidad peruana a precios justos.</p>
-      <div class="a9-redes">
-        <a href="#" aria-label="Facebook">Facebook</a>
-        <a href="#" aria-label="Instagram">Instagram</a>
-        <a href="#" aria-label="TikTok">TikTok</a>
-      </div>
+
+    <div class="contenedor">
+
+        <div class="a9-footer-grid">
+
+            <!-- MARCA Y REDES SOCIALES -->
+            <div class="a9-footer-marca">
+
+                <a href="#inicio" class="a9-logo" aria-label="Moda Urbana, inicio">
+                    MODA<span>Urbana</span>
+                </a>
+
+                <p class="a9-descripcion">
+                    Ropa moderna para toda la familia.
+                    Calidad, comodidad y estilo a precios justos.
+                </p>
+
+                <h4 class="a9-redes-titulo">Síguenos en nuestras redes</h4>
+
+                <div class="a9-redes">
+
+                    <a href="#" aria-label="Facebook">
+                        f
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        ◎
+                    </a>
+
+                    <a href="#" aria-label="TikTok">
+                        ♪
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ENLACES DE TIENDA -->
+            <div class="a9-footer-columna">
+
+                <h4>Explora nuestra tienda</h4>
+
+                <a href="#hombre">Moda para hombre</a>
+                <a href="#mujer">Moda para mujer</a>
+                <a href="#ninos">Moda para niños</a>
+                <a href="#accesorios">Accesorios</a>
+                <a href="#ofertas">Ofertas especiales</a>
+
+            </div>
+
+
+            <!-- ENLACES DE AYUDA -->
+            <div class="a9-footer-columna">
+
+                <h4>Centro de ayuda</h4>
+
+                <a href="#contacto">Contáctanos</a>
+                <a href="#contacto">Información de envíos</a>
+                <a href="#contacto">Cambios y devoluciones</a>
+                <a href="#contacto">Consultas sobre tallas</a>
+
+            </div>
+
+
+            <!-- MEDIOS DE PAGO -->
+            <div class="a9-footer-columna a9-footer-pagos">
+
+                <h4>Medios de pago</h4>
+
+                <p>Compra de manera fácil y segura.</p>
+
+                <div class="a9-pagos">
+
+                    <span>VISA</span>
+                    <span>Mastercard</span>
+                    <span>Yape</span>
+                    <span>Plin</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BARRA INFERIOR -->
+        <div class="a9-footer-inferior">
+
+            <p class="a9-copy">
+                © <span id="a9-anio">2026</span> Moda Urbana.
+                Todos los derechos reservados.
+            </p>
+
+            <p class="a9-copy-creditos">
+                Desarrollado por los alumnos del aula TD-6A8.
+            </p>
+
+        </div>
+
     </div>
-    <div>
-      <h4>Tienda</h4>
-      <a href="#hombre">Hombre</a>
-      <a href="#mujer">Mujer</a>
-      <a href="#ninos">Niños</a>
-      <a href="#accesorios">Accesorios</a>
-      <a href="#ofertas">Ofertas</a>
-    </div>
-    <div>
-      <h4>Ayuda</h4>
-      <a href="#">Envíos</a>
-      <a href="#">Cambios y devoluciones</a>
-      <a href="#">Guía de tallas</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-    <div>
-      <h4>Medios de pago</h4>
-      <div class="a9-pagos"><span>VISA</span><span>Mastercard</span><span>Yape</span><span>Plin</span></div>
-    </div>
-  </div>
-  <p class="a9-copy">© <span id="a9-anio">2026</span> Moda Urbana · Desarrollado por los alumnos del aula TD-6A8</p>
+
 </footer>
 
-<!-- Botón flotante de WhatsApp: cambia el número en href y en el JS -->
-<a class="a9-whatsapp" href="https://wa.me/51999999999" target="_blank" aria-label="Escríbenos por WhatsApp">💬</a>
+
+<!-- =========================================================
+     BOTÓN FLOTANTE DE WHATSAPP
+     ========================================================= -->
+
+<a
+    class="a9-whatsapp"
+    href="https://wa.me/51999999999"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Escríbenos por WhatsApp"
+    title="Contáctanos por WhatsApp"
+>
+    <span aria-hidden="true">☎</span>
+</a>

@@ -1,44 +1,716 @@
-/* ALUMNO 9 - Contacto + Newsletter + Footer. Usa SOLO clases que empiecen con .a9- */
-.a9-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
-.a9-info { display: flex; flex-direction: column; gap: 22px; }
-.a9-dato { display: flex; gap: 14px; align-items: flex-start; }
-.a9-dato > span { font-size: 1.5rem; width: 50px; height: 50px; border-radius: 50%; background: var(--crema); display: grid; place-items: center; flex-shrink: 0; }
-.a9-dato p { color: var(--gris); font-size: .9rem; }
 
-/* Formulario */
-.a9-form { background: var(--crema); padding: 30px; border-radius: var(--radio); display: flex; flex-direction: column; gap: 14px; }
-.a9-form label { display: flex; flex-direction: column; gap: 6px; font-size: .85rem; font-weight: 500; }
-.a9-form input, .a9-form select, .a9-form textarea { padding: 12px 14px; border: 1px solid var(--borde); border-radius: 8px; font-size: .95rem; background: #fff; }
-.a9-form input:focus, .a9-form select:focus, .a9-form textarea:focus { outline: 2px solid var(--acento); border-color: transparent; }
-.a9-form .btn { align-self: flex-start; }
-.a9-error { color: var(--rojo); font-size: .85rem; min-height: 1.2em; }
+/* =========================================================
+   ALUMNO 9 - CONTACTO, NEWSLETTER Y FOOTER
+   Todas las clases propias utilizan el prefijo .a9-
+   ========================================================= */
 
-/* Newsletter */
-.a9-newsletter { background: var(--acento); color: #fff; padding: 46px 0; }
-.a9-newsletter-caja { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
-.a9-newsletter h3 { font-family: var(--fuente-titulo); font-size: 1.8rem; }
-.a9-suscribir { display: flex; gap: 10px; flex-wrap: wrap; }
-.a9-suscribir input { padding: 12px 18px; border-radius: 999px; border: 0; min-width: 260px; }
 
-/* Footer */
-.a9-footer { background: var(--negro); color: #d6d6d6; padding: 60px 0 20px; }
-.a9-footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 30px; }
-.a9-footer h4 { color: #fff; margin-bottom: 12px; }
-.a9-footer-grid > div > a { display: block; font-size: .9rem; margin-bottom: 8px; transition: .2s; }
-.a9-footer-grid a:hover { color: var(--acento); }
-.a9-logo { font-family: var(--fuente-titulo); font-size: 1.6rem; color: #fff; font-weight: 700; letter-spacing: 2px; }
-.a9-logo span { color: var(--acento); font-style: italic; margin-left: 6px; }
-.a9-descripcion { font-size: .9rem; margin: 10px 0 16px; }
-.a9-redes { display: flex; gap: 14px; font-size: .85rem; }
-.a9-pagos { display: flex; flex-wrap: wrap; gap: 8px; }
-.a9-pagos span { background: #fff; color: var(--negro); font-size: .75rem; font-weight: 700; padding: 6px 10px; border-radius: 6px; }
-.a9-copy { text-align: center; font-size: .8rem; margin-top: 40px; padding-top: 20px; border-top: 1px solid #2b2b2b; }
+/* =========================================================
+   1. SECCIÓN PRINCIPAL DE CONTACTO
+   ========================================================= */
 
-/* Botón flotante WhatsApp */
-.a9-whatsapp { position: fixed; right: 22px; bottom: 22px; width: 58px; height: 58px; border-radius: 50%; background: var(--verde); display: grid; place-items: center; font-size: 1.7rem; box-shadow: 0 8px 20px rgba(0, 0, 0, .25); z-index: 90; transition: .2s; }
-.a9-whatsapp:hover { transform: scale(1.1); }
+.a9-seccion {
+    padding-top: 85px;
+    padding-bottom: 90px;
+}
 
-@media (max-width: 850px) {
-  .a9-grid { grid-template-columns: 1fr; }
-  .a9-footer-grid { grid-template-columns: 1fr 1fr; }
+.a9-encabezado {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.a9-eyebrow {
+    color: var(--acento);
+    font-size: .78rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.a9-encabezado .titulo-seccion {
+    margin-bottom: 14px;
+}
+
+.a9-encabezado .subtitulo-seccion {
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   2. DISTRIBUCIÓN DE CONTACTO
+   ========================================================= */
+
+.a9-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 45px;
+    align-items: stretch;
+}
+
+
+/* =========================================================
+   3. INFORMACIÓN DE LA TIENDA
+   ========================================================= */
+
+.a9-info {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 32px;
+    background: var(--crema);
+    border-radius: var(--radio);
+    border: 1px solid var(--borde);
+}
+
+.a9-info-intro {
+    margin-bottom: 8px;
+}
+
+.a9-info-etiqueta {
+    display: inline-block;
+    color: var(--acento);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.a9-info-intro h3 {
+    font-family: var(--fuente-titulo);
+    color: var(--negro);
+    font-size: 1.75rem;
+    margin-bottom: 10px;
+}
+
+.a9-info-intro p {
+    color: var(--gris);
+    font-size: .93rem;
+    line-height: 1.8;
+}
+
+
+/* Datos individuales */
+
+.a9-dato {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.a9-dato:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .06);
+}
+
+.a9-dato .a9-icono {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--crema);
+    font-size: 1.4rem;
+}
+
+.a9-dato h4 {
+    color: var(--negro);
+    font-size: .95rem;
+    margin-bottom: 5px;
+}
+
+.a9-dato p {
+    color: var(--gris);
+    font-size: .86rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+
+/* Nota de atención */
+
+.a9-info-nota {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 15px;
+    background: rgba(255, 255, 255, .65);
+    border-left: 3px solid var(--acento);
+    border-radius: 8px;
+}
+
+.a9-info-nota span {
+    font-size: 1.2rem;
+}
+
+.a9-info-nota p {
+    color: var(--gris);
+    font-size: .85rem;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   4. FORMULARIO DE CONTACTO
+   ========================================================= */
+
+.a9-form {
+    background: #fff;
+    padding: 38px;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .06);
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+}
+
+.a9-form-encabezado {
+    margin-bottom: 5px;
+}
+
+.a9-form-encabezado > span {
+    color: var(--acento);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.a9-form-encabezado h3 {
+    color: var(--negro);
+    font-family: var(--fuente-titulo);
+    font-size: 1.8rem;
+    margin: 10px 0;
+}
+
+.a9-form-encabezado p {
+    color: var(--gris);
+    font-size: .9rem;
+    line-height: 1.6;
+}
+
+
+/* Campos */
+
+.a9-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.a9-campo label,
+.a9-suscribir label {
+    color: var(--negro);
+    font-size: .88rem;
+    font-weight: 600;
+}
+
+.a9-form input,
+.a9-form select,
+.a9-form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--borde);
+    border-radius: 9px;
+    background: #fff;
+    color: var(--negro);
+    font-family: inherit;
+    font-size: .92rem;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.a9-form input::placeholder,
+.a9-form textarea::placeholder {
+    color: #a0a0a0;
+}
+
+.a9-form input:focus,
+.a9-form select:focus,
+.a9-form textarea:focus {
+    outline: none;
+    border-color: var(--acento);
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, .06);
+}
+
+.a9-form textarea {
+    resize: vertical;
+    min-height: 125px;
+    line-height: 1.6;
+}
+
+
+/* Mensaje de error */
+
+.a9-error {
+    color: var(--rojo);
+    font-size: .85rem;
+    line-height: 1.5;
+    min-height: 1.2em;
+}
+
+
+/* Botón de envío */
+
+.a9-form .a9-boton-enviar {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    border-radius: 9px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.a9-form .a9-boton-enviar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .12);
+}
+
+.a9-privacidad {
+    color: var(--gris);
+    font-size: .76rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   5. NEWSLETTER
+   ========================================================= */
+
+.a9-newsletter {
+    position: relative;
+    overflow: hidden;
+    background: var(--acento);
+    color: #fff;
+    padding: 65px 0;
+}
+
+.a9-newsletter-caja {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.a9-newsletter-etiqueta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: .73rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    opacity: .9;
+}
+
+.a9-newsletter-etiqueta span {
+    font-size: 1.1rem;
+}
+
+.a9-newsletter h3 {
+    font-family: var(--fuente-titulo);
+    font-size: clamp(1.7rem, 3vw, 2.3rem);
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.a9-newsletter-texto p {
+    font-size: .94rem;
+    line-height: 1.8;
+    opacity: .9;
+    max-width: 480px;
+}
+
+
+/* Formulario newsletter */
+
+.a9-suscribir {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.a9-suscribir label {
+    color: #fff;
+}
+
+.a9-newsletter-campo {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.a9-suscribir input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px 18px;
+    border: 2px solid transparent;
+    border-radius: 9px;
+    background: #fff;
+    color: var(--negro);
+    font-size: .9rem;
+}
+
+.a9-suscribir input:focus {
+    outline: none;
+    border-color: var(--negro);
+}
+
+.a9-suscribir input::placeholder {
+    color: #999;
+}
+
+.a9-suscribir button {
+    padding: 13px 20px;
+    border-radius: 9px;
+    background: var(--negro);
+    color: #fff;
+    border: 1px solid var(--negro);
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.a9-suscribir button:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+.a9-suscribir button span {
+    margin-left: 7px;
+}
+
+.a9-newsletter-mensaje {
+    min-height: 1.2em;
+    font-size: .84rem;
+    line-height: 1.5;
+}
+
+.a9-suscribir small {
+    font-size: .75rem;
+    line-height: 1.6;
+    opacity: .85;
+}
+
+
+/* =========================================================
+   6. FOOTER
+   ========================================================= */
+
+.a9-footer {
+    background: var(--negro);
+    color: #d6d6d6;
+    padding: 70px 0 20px;
+}
+
+.a9-footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 38px;
+    padding-bottom: 45px;
+}
+
+.a9-footer h4 {
+    color: #fff;
+    font-size: .96rem;
+    margin-bottom: 22px;
+    font-weight: 700;
+}
+
+
+/* Marca */
+
+.a9-logo {
+    display: inline-block;
+    font-family: var(--fuente-titulo);
+    font-size: 1.8rem;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.a9-logo span {
+    color: var(--acento);
+    font-style: italic;
+    margin-left: 5px;
+}
+
+.a9-descripcion {
+    max-width: 280px;
+    font-size: .87rem;
+    line-height: 1.8;
+    color: #b8b8b8;
+    margin-bottom: 24px;
+}
+
+
+/* Redes sociales */
+
+.a9-redes-titulo {
+    font-size: .83rem !important;
+    margin-bottom: 13px !important;
+}
+
+.a9-redes {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.a9-redes a {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #555;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: background .25s ease, border-color .25s ease, transform .25s ease;
+}
+
+.a9-redes a:hover {
+    background: var(--acento);
+    border-color: var(--acento);
+    transform: translateY(-3px);
+}
+
+
+/* Columnas de enlaces */
+
+.a9-footer-columna {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.a9-footer-columna > a {
+    display: inline-block;
+    color: #b8b8b8;
+    font-size: .86rem;
+    margin-bottom: 13px;
+    transition: color .2s ease, transform .2s ease;
+}
+
+.a9-footer-columna > a:hover {
+    color: var(--acento);
+    transform: translateX(4px);
+}
+
+
+/* Medios de pago */
+
+.a9-footer-pagos p {
+    color: #b8b8b8;
+    font-size: .84rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.a9-pagos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.a9-pagos span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 34px;
+    padding: 7px 11px;
+    background: #fff;
+    color: var(--negro);
+    font-size: .72rem;
+    font-weight: 800;
+    border-radius: 6px;
+}
+
+
+/* =========================================================
+   7. BARRA INFERIOR
+   ========================================================= */
+
+.a9-footer-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid #383838;
+    padding-top: 22px;
+}
+
+.a9-copy,
+.a9-copy-creditos {
+    color: #aaa;
+    font-size: .78rem;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   8. BOTÓN FLOTANTE DE WHATSAPP
+   ========================================================= */
+
+.a9-whatsapp {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--verde);
+    color: #fff;
+    font-size: 1.8rem;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .25);
+    z-index: 90;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.a9-whatsapp:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .3);
+}
+
+
+/* =========================================================
+   9. ADAPTACIÓN PARA TABLETS
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .a9-grid {
+        gap: 25px;
+    }
+
+    .a9-form {
+        padding: 28px;
+    }
+
+    .a9-footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+
+/* =========================================================
+   10. ADAPTACIÓN PARA CELULARES
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .a9-seccion {
+        padding-top: 60px;
+        padding-bottom: 65px;
+    }
+
+    .a9-encabezado {
+        margin-bottom: 32px;
+    }
+
+    .a9-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .a9-info {
+        padding: 23px;
+    }
+
+    .a9-form {
+        padding: 25px 20px;
+    }
+
+    .a9-newsletter {
+        padding: 48px 0;
+    }
+
+    .a9-newsletter-caja {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .a9-footer {
+        padding-top: 50px;
+    }
+
+    .a9-footer-grid {
+        gap: 32px 22px;
+    }
+
+    .a9-footer-inferior {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================================
+   11. ADAPTACIÓN PARA PANTALLAS PEQUEÑAS
+   ========================================================= */
+
+@media (max-width: 450px) {
+
+    .a9-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .a9-newsletter-campo {
+        flex-direction: column;
+    }
+
+    .a9-suscribir button {
+        width: 100%;
+    }
+
+    .a9-dato {
+        padding: 12px;
+    }
+
+    .a9-whatsapp {
+        width: 52px;
+        height: 52px;
+        right: 16px;
+        bottom: 16px;
+    }
+
+}
+
+
+/* =========================================================
+   12. ACCESIBILIDAD: REDUCIR ANIMACIONES
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .a9-dato,
+    .a9-redes a,
+    .a9-footer-columna > a,
+    .a9-whatsapp,
+    .a9-suscribir button,
+    .a9-form .a9-boton-enviar {
+        transition: none;
+    }
+
 }
